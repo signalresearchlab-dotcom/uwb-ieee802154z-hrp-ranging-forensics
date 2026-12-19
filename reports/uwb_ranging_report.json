@@ -1,0 +1,42 @@
+{
+  "capture_file": "data/uwb_802154z_multipath_1gsps.cf32",
+  "capture_sha256": "2f3109368cbc47f9725a503a4083f3fa8deccb29d4c875dafeb81909994c9cf8",
+  "sample_rate_hz": 1000000000.0,
+  "true_distance_m": 12.6962,
+  "first_path_distance_m": 12.6154,
+  "first_path_error_cm": 8.08,
+  "naive_peak_error_cm": 139.4,
+  "sts_psr_db": 23.59,
+  "sts_authenticated": true,
+  "ds_twr": {
+    "true_distance_m": 12.6962,
+    "ss_twr_distance_m": 14.6751,
+    "ss_twr_error_cm": 197.89,
+    "ds_twr_distance_m": 12.6962,
+    "ds_twr_error_cm": 0.002
+  },
+  "snr_sweep_rmse_cm": {
+    "snr_db": [
+      6.0,
+      10.0,
+      14.0,
+      18.0,
+      22.0
+    ],
+    "first_path_rmse_cm": [
+      7.97,
+      8.0,
+      8.03,
+      8.05,
+      8.06
+    ],
+    "naive_rmse_cm": [
+      139.4,
+      139.4,
+      139.4,
+      139.4,
+      139.4
+    ]
+  },
+  "hardware_status": "NOT_EXECUTED (synthetic 1 GSPS complex64 IEEE 802.15.4z HRP UWB benchmark)"
+}
