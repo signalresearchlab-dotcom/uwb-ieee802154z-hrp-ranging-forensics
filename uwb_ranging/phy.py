@@ -125,7 +125,7 @@ def verify_sts_security(rx_sts: np.ndarray, expected_sts: np.ndarray) -> dict:
         "sts_corr_curve": corr,
         "sts_peak_norm": round(peak, 4),
         "sts_psr_db": round(psr_db, 2),
-        "authenticated": bool(psr_db > 12.0),
+        "authenticated": bool(psr_db > 14.0 and peak > 0.35),
     }
 
 def compute_ds_twr_distance(
