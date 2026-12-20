@@ -20,3 +20,11 @@ python3 generate_artifacts.py
 - **IQ File:** `data/uwb_802154z_multipath_1gsps.cf32` (`complex64`, `1 GSPS`, multipath indoor UWB capture with attenuated LOS path + strong `+4.2 ns` NLOS wall reflection)
 - **Audit Report & SHA-256:** `reports/uwb_ranging_report.json`
 - **Verification Status:** `5/5 pytest` passing (`hardware_status: NOT_EXECUTED`).
+
+---
+
+## Author & License
+
+- **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
+- **Organization:** [Signal Research Lab](https://github.io)
+- **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)
