@@ -31,4 +31,4 @@ python3 generate_artifacts.py
 
 ## Consulting, Custom R&D & Collaboration
 
-![Signal Research Lab — Consulting & Collaboration](https://github.com/signalresearchlab-dotcom)
+![Signal Research Lab — Consulting & Collaboration](https://raw.githubusercontent.com/signalresearchlab-dotcom/uwb-ieee802154z-hrp-ranging-forensics/main/SIGNAL_RESEARCH_LAB_SERVICES.png)
